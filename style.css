@@ -109,6 +109,10 @@ h1 span { display: block; width: fit-content; color: inherit; background: none; 
 .code-mark { display: grid; color: var(--text); font: 600 2.35rem/1.05 var(--display); letter-spacing: -.04em; text-align: center; text-shadow: 0 0 28px rgba(127, 161, 211, .4); }
 .code-mark span { color: var(--muted); }
 .project-design .project-visual { background: linear-gradient(135deg, #1a1b31, #003e66); }
+.project-phos .project-visual { display: grid; place-items: center; background: radial-gradient(circle at center, rgba(240, 199, 94, .2), transparent 42%), linear-gradient(135deg, #1a1b31, #003e66); }
+.phos-mark { display: grid; justify-items: center; color: #fffdf6; font: 600 3rem/1 var(--display); letter-spacing: .12em; text-shadow: 0 0 24px rgba(240, 199, 94, .45); }
+.phos-mark span { margin-bottom: 8px; color: #f0c75e; font: 500 .65rem var(--mono); letter-spacing: .25em; }
+.phos-mark i { margin-top: 12px; color: #f0c75e; font-size: 1.1rem; font-style: normal; }
 .project-misc .project-visual { background: linear-gradient(135deg, #003e66, #8c7eb3); }
 .project-design .mock-window { transform: rotate(3deg); }
 .project-misc .mock-window { transform: rotate(-2deg); }
